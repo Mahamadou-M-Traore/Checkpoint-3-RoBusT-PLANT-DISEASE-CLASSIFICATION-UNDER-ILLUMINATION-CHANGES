@@ -1,0 +1,6 @@
+max distance (bits),test images flagged,share of test set (%),same class as neighbour (%)
+0,51,1.4,56.9
+2,1163,31.96,44.2
+4,2285,62.79,40.3
+6,2959,81.31,39.0
+8,3338,91.73,37.8

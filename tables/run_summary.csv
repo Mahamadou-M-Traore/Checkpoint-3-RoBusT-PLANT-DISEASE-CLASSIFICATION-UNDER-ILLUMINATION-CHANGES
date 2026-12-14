@@ -1,0 +1,7 @@
+run_id,experiment,seed,best_epoch,best_val_macro_f1,train_time_s,sec_per_epoch,checkpoint
+E1_seed2026,E1,2026,5,0.9952,190.8,38.2,E1_seed2026_best.pth
+E1_seed11,E1,11,5,0.995,189.4,37.9,E1_seed11_best.pth
+E1_seed23,E1,23,5,0.9955,182.7,36.5,E1_seed23_best.pth
+E2_seed2026,E2,2026,5,0.9939,195.7,39.1,E2_seed2026_best.pth
+E2_seed11,E2,11,5,0.9935,198.4,39.7,E2_seed11_best.pth
+E2_seed23,E2,23,5,0.9963,196.8,39.4,E2_seed23_best.pth

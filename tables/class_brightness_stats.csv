@@ -1,0 +1,11 @@
+short_label,count,mean,std,min,max
+Bacterial_spot,2127,0.4116,0.042,0.293,0.6103
+Early_blight,1000,0.4338,0.0555,0.2972,0.7366
+Late_blight,1902,0.4457,0.1111,0.0324,0.7019
+Leaf_Mold,952,0.4527,0.0494,0.2534,0.5884
+Septoria_leaf_spot,1771,0.5135,0.0642,0.3281,0.7319
+Spider_mites Two-spotted_spider_mite,1676,0.4679,0.0396,0.2116,0.6283
+Target_Spot,1404,0.4658,0.0365,0.1958,0.7629
+Tomato_Yellow_Leaf_Curl_Virus,5357,0.448,0.0553,0.1853,0.7287
+Tomato_mosaic_virus,373,0.4603,0.0484,0.271,0.6477
+healthy,1585,0.456,0.0297,0.2945,0.5605
