@@ -1,6 +1,0 @@
-test_index,sample_id,true_label,prediction,confidence,correct
-3194,8f4b78fa-aae1-493b-b132-6b00f03a32fe___Com.G_SpM_FL 8482.JPG,Spider_mites Two-spotted_spider_mite,Spider_mites Two-spotted_spider_mite,1.0,True
-819,111d4096-e9eb-4f32-9a25-f3c19b92c627___YLCV_GCREC 2209.JPG,Tomato_Yellow_Leaf_Curl_Virus,Tomato_Yellow_Leaf_Curl_Virus,1.0,True
-939,fabaa5c5-3180-49b7-b538-d1a31316afd8___GHLB2 Leaf 121.4.JPG,Late_blight,Late_blight,0.9999,True
-1343,988132c4-574d-471e-9c51-d9b14ab2e45e___Com.G_TgS_FL 9909.JPG,Target_Spot,Early_blight,0.8268,False
-3225,988ee8f8-285f-4b88-a37d-2876d964d07a___Com.G_SpM_FL 8652.JPG,Spider_mites Two-spotted_spider_mite,Spider_mites Two-spotted_spider_mite,1.0,True

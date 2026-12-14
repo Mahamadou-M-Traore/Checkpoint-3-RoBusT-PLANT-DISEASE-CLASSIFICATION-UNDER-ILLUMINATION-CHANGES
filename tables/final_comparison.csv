@@ -1,3 +1,0 @@
-Model,Val macro-F1,Clean test acc,Clean test macro-F1,Avg macro-F1 at 0.50 & 1.50,Avg macro-F1 at gamma 0.7 & 1.4,Train time (s)
-E1 (no brightness aug.),0.9952 ± 0.0003,0.9962 ± 0.0005,0.9953 ± 0.0008,0.8082 ± 0.0383,0.9872 ± 0.0014,188
-E2 (brightness aug. 0.65-1.35),0.9946 ± 0.0015,0.9949 ± 0.0008,0.9937 ± 0.0010,0.9824 ± 0.0020,0.9834 ± 0.0030,197

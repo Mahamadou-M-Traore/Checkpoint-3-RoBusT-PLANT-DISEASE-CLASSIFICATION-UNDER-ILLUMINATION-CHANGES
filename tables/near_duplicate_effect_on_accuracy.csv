@@ -1,3 +1,0 @@
-model,flagged images,accuracy on flagged,other images,accuracy on other images
-E1,2285,0.9965,1354,0.9956
-E2,2285,0.9945,1354,0.9956

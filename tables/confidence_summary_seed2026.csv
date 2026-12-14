@@ -1,3 +1,0 @@
-model,correct predictions,mean confidence (correct),wrong predictions,mean confidence (wrong)
-E1,3625,0.9963,14,0.8038
-E2,3622,0.9961,17,0.709
