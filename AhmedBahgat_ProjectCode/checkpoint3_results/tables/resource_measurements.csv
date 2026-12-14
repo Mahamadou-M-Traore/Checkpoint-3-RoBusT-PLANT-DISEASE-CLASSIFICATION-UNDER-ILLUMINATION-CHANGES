@@ -1,0 +1,8 @@
+Measure,Value,Measurement conditions
+Parameters (E1 and E2),"1,528,106",MobileNetV3-Small with 10-class head
+Checkpoint file size,6.24 MB,"state_dict, float32"
+Training time E1 (mean per run),188 s,"5 epochs, includes validation, Tesla T4, AMP"
+Training time E2 (mean per run),197 s,"5 epochs, includes validation, Tesla T4, AMP"
+"Latency, batch 1, device",5.36 ms / image,"Tesla T4, float32, 20 warm-up and 100 runs, model only"
+"Latency, batch 64, device",13.6 ms / batch (4709 images/s),"Tesla T4, float32, 20 warm-up and 30 runs, model only"
+"Latency, batch 1, CPU",9.02 ms / image,"Colab CPU, float32, 5 warm-up and 30 runs, model only"

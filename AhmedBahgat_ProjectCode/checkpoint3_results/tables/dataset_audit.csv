@@ -1,0 +1,6 @@
+Stage,Train,Validation,Test,Total
+Original tomato subset,,,,18160
+After stratified split (train+val shown in Train),14521.0,,3639.0,18160
+Remove train/test exact duplicates,14515.0,,3639.0,18154
+Grouped validation split,11611.0,2904.0,3639.0,18154
+Remove internal copies (frozen v3),11606.0,2902.0,3639.0,18147
